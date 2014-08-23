@@ -1,4 +1,4 @@
-Databases:
+# Databases:
 1. commands
-1. help
-1. zones
+2. help
+3. zones
