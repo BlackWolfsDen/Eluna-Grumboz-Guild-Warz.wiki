@@ -1,56 +1,8 @@
 # commands:
-1. guild
-2. commands
-3. info_loc
-4. list_loc
-5. tele
-6. version
-7. loc
-8. farm
-9. barrack
-10. hall
-11. pig
-12. guard
-13. GLD_lvlb
-14. GLD_lvls
-15. respawn_flag
-16. details_loc
-17. table
-18. GM_admin
-19. GM_minimum
-20. currency
-21. loc_cost
-22. farm_cost
-23. barrack_cost
-24. hall_cost
-25. pig_cost
-26. guard_cost
-27. farm_L
-28. bararack_L
-29. hall_L
-30. pig_L
-31. guard_L
-32. pig_payz
-33. gift_count
-34. flag_require
-35. Server
-36. flag_id
-37. farm_id
-38. barrack_id
-39. hall_id
-40. pig_id
-41. guard_id
-42. x1
-43. x2
-44. x3
-45. command_set
-46. anarchy
-47. f_timer
-48. s_timer
 
 ***
 Each row of commands is for each unique guild.
-
+command level = who can change the value.(1 = member :: 4 = Guild Master :: 6 = Admin :: 7 = system-locked)
 1. **Guild**
 
  Name of the guild that a row of commands belong too.(allows for the modifiable commands)
