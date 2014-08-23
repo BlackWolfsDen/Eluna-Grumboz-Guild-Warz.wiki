@@ -78,7 +78,7 @@ command level = who can change the value.(4 = Guild Master :: 6 = Admin :: 7 = s
  example "/guild sell farm" will allow a guildmember with acces to sell commands to sell a farm for custom currency.
 
 
-9. **barracks**
+9. **barrack**
 
  this entry is used for buy/sell/reset target."name of the thing that makes guards lol"
 
