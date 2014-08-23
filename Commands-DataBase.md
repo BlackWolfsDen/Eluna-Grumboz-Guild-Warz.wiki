@@ -294,7 +294,7 @@ Each row of commands is for each unique guild.
 
 34. **pig_payz**
 
- this is where  you set the timer for pig_payz in ms
+ this is where  you set the timer for pig_payz in milli-seconds
 
  default = 1800000
 
@@ -379,7 +379,7 @@ Each row of commands is for each unique guild.
 
 50. **s_timer**
 
- value used for the no-tag-flag-timer duration
+ value used for the no-tag-flag-timer duration in seconds
 
  values = (1 = 1 second )
 
