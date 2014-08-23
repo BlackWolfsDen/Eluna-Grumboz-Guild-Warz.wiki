@@ -211,69 +211,176 @@ Each row of commands is for each unique guild.
  default = 0 guild master only
 
 17. **respawn_flag**
+ 
+ a command used to respawn a missing flag . only accessible by Game Masters who can acees GM_minimum.
 
+ default = "flag"
+
+ example"/guild flag" will spawn a new location guild flag when the original is missing.
+ 
 18. **details_loc**
+
+ a GM command to list detailed info about a location like "info". requires GM_minimum
+
+ default = "loc"
+
+ example "/guild loc"
 
 19. **table**
 
+ this entry is used to reload all the guild warz tables
+
+ default = "table"
+
+ example "/guild reload table" will reload all the tables if Gm has GM_minimum
+
 20. **GM_admin**
+
+ this entry is where you identify the GM rank of the admin.
 
 21. **GM_minimum**
 
+ this entry is used to identify the minimum required rank for GM's to access the GM commands
+
 22. **currency**
+
+ this is the id of the item used for currency
+ 
+ default = 62006 - "guild coin"
 
 23. **loc_cost**
 
+ this is where you set how much a location base cost is
+
 24. **farm_cost**
+
+ this is where you set the cost to purchase a farm
 
 25. **barrack_cost**
 
+ this is where you set the cost to purchase a barrack
+
 26. **hall_cost**
+
+ this is where you set the cost to purchase a hall
 
 27. **pig_cost**
 
+ this is where you set the cost of each pig
+
 28. **guard_cost**
+
+ this is where you set the cost of each guard
 
 29. **farm_L**
 
+ this is where you set the limit of farms per location
+
 30. **barrack_L**
+
+ this is where you set the limit of barracks per location
 
 31. **hall_L**
 
+ this is where you set the limit of halls per location
+
 32. **pig_L**
+
+ this is where you set the limit of pigs per farm
 
 33. **guard_L**
 
+ this is where you set the limit of guards per barrack
+
 34. **pig_payz**
+
+ this is where  you set the timer for pig_payz in ms
+
+ default = 1800000
+
+ values = (1 = 1ms :: 1000 = 1 second ::  60000 = 1 minute :: 600000 == 10 minutes :: 900000 == 15 minutes :: 1800000 == 30 minutes)
 
 35. **gift_count**
 
+ this is where you set the amount of custom currency that a guild master recieves when they create a new guild.
+
+ default = 25
+
 36. **flag_require**
+
+ this is where you can set the core to require thatan invading force **MUST** kill **ALL** guards before they can tag the flag.
+
+ values = (0 = off, 1 = on)
+
+ default = 0
+
+ example "/guild set flag_require 1" will set the core to require all guards be killed
 
 37. **server**
 
+ value used by core - DONT EDIT -
+
 38. **flag_id**
+
+ item id used for the flag
+
+ default = 187432 :: core uses a players team value to shift this value +1 when needed
 
 39. **farm_id**
 
+ object id used for the farms
+
 40. **barrack_id**
+
+ object id used for the barracks
 
 41. **hall_id**
 
+ object id used for the halls
+
 42. **pig_id**
+
+ creature id used for the pigs
 
 43. **guard_id**
 
-44. **x1**
+ creature id used for the guards
 
-45. **x2**
+44. **x1** -- unused
 
-46. **x3**
+45. **x2** -- unused
+
+46. **x3** -- unused
 
 47. **command_set**
 
+ this entry is used for changing values in-game
+
+ default = "set"
+
+ example "/guild set flag_require 1" will set the core to require all guards be killed
+
 48. **anarchy**
+
+ this value turns on/off the Anarchy system. same faction invasions on/off
+
+ values = (0 == off, 1 = on)
+
+ default = 0
 
 49. **f_timer**
 
+ this value turns on/off the no-tag-flag-timer. when a new flag is spawned then a timer will not allow it to be tagged until the timer expires.
+
+ values = (0 = off, 1 = on)
+
+ default = 0
+
+
 50. **s_timer**
+
+ value used for the no-tag-flag-timer duration
+
+ values = (1 = 1 second )
+
+ default = 300 (seconds)
