@@ -3,6 +3,8 @@
 ***
 Each row of commands is for each unique guild.
 command level = who can change the value.(4 = Guild Master :: 6 = Admin :: 7 = system-locked)
+
+
 1. **Guild**
 
  Name of the guild that a row of commands belong too.(allows for the modifiable commands)
