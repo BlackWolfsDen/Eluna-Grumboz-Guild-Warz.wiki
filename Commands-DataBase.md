@@ -13,7 +13,7 @@ command level = who can change the value.(4 = Guild Master :: 6 = Admin :: 7 = s
 
 2. **commands**
 
- this entry is used to list all available commands to the player.
+ this entry is is a command used to list all available commands to the player.
 
  default = "commands"
 
@@ -24,7 +24,7 @@ command level = who can change the value.(4 = Guild Master :: 6 = Admin :: 7 = s
 
 3. **info_loc**
 
- this entry will allow guildmembers to produce a list of information about the location they are currently in.
+ this entry is a command that will allow guildmembers to produce a list of information about the location they are currently in.
 
  default = "info"
 
@@ -35,7 +35,7 @@ command level = who can change the value.(4 = Guild Master :: 6 = Admin :: 7 = s
 
 4. **list_loc**
 
- this entry will allow a guild member to produce a list of all locations there guild owns.
+ this entry is a command that will allow a guild member to produce a list of all locations there guild owns.
 
  default = "list"
 
@@ -46,7 +46,7 @@ command level = who can change the value.(4 = Guild Master :: 6 = Admin :: 7 = s
 
 5. **tele**
 
- this entry allows players to teleport to there guild owned locations.
+ this entry is a command that allows players to teleport to there guild owned locations.
 
  default = "gtele"
 
@@ -55,7 +55,7 @@ command level = who can change the value.(4 = Guild Master :: 6 = Admin :: 7 = s
 
 6. **version**
 
- this entry allows any guildmember to just the usless version info of Guild Warz
+ this entry is a command that allows any guildmember to just the usless version info of Guild Warz
 
  default = "ver"
 
@@ -64,7 +64,7 @@ command level = who can change the value.(4 = Guild Master :: 6 = Admin :: 7 = s
 
 7. **loc**
 
- this entry is used for buy/sell/reset/lock target."the ground your guild will build upon."
+ this entry command is used for buy/sell/reset/lock target."the ground your guild will build upon."
 
  default "area"
 
@@ -73,7 +73,7 @@ command level = who can change the value.(4 = Guild Master :: 6 = Admin :: 7 = s
 
 8. **farm**
 
- this entry is used to identify buy/sell/reset target. "name of the thing that makes pigs lol"
+ this entry is name used to identify for buy/sell/reset target. "name of the thing that makes pigs lol"
 
  default = "farm"
 
@@ -82,7 +82,7 @@ command level = who can change the value.(4 = Guild Master :: 6 = Admin :: 7 = s
 
 9. **barrack**
 
- this entry is used for buy/sell/reset target."name of the thing that makes guards lol"
+ this entry is a name used for buy/sell/reset target."name of the thing that makes guards lol"
 
  default = "barracks"
 
@@ -93,7 +93,7 @@ command level = who can change the value.(4 = Guild Master :: 6 = Admin :: 7 = s
 
 10. **hall**
 
- this entry is used for buy/sell/reset target."the big ass building"
+ this entry is a name used for buy/sell/reset target."the big ass building"
 
  default = "hall"
 
@@ -104,7 +104,7 @@ command level = who can change the value.(4 = Guild Master :: 6 = Admin :: 7 = s
 
 11. **pig**
 
- this command is used for buy/sell/reset target."its just a pig but you could name it porker"
+ this entry is a name used for buy/sell/reset target."its just a pig but you could name it porker"
 
  default = "pig"
 
@@ -115,7 +115,7 @@ command level = who can change the value.(4 = Guild Master :: 6 = Admin :: 7 = s
 
 12. **guard**
 
- this entry is used for buy/sell/reset target.
+ this entry is a name used for buy/sell/reset target.
 
  default = "guard"
 
@@ -126,7 +126,7 @@ command level = who can change the value.(4 = Guild Master :: 6 = Admin :: 7 = s
 
 13. **buy**
 
- this entry is used to buy.
+ this entry is the command used to buy xx.
  
  command level `4` - Guild Master
 
@@ -135,7 +135,7 @@ command level = who can change the value.(4 = Guild Master :: 6 = Admin :: 7 = s
 
 14. **sell**
 
- this entry is used to sell.
+ this entry is the command used to sell xx.
 
  command level `4` - Guild Master
 
@@ -166,7 +166,7 @@ command level = who can change the value.(4 = Guild Master :: 6 = Admin :: 7 = s
 
 17. **respawn_flag**
  
- a command used to respawn a missing flag . only accessible by Game Masters who can acees GM_minimum.
+ this entry is a command used to respawn a missing flag . only accessible by Game Masters who can acees GM_minimum.
 
  default = "flag"
 
@@ -184,7 +184,7 @@ command level = who can change the value.(4 = Guild Master :: 6 = Admin :: 7 = s
 
 19. **table**
 
- this entry is used to reload all the guild warz tables
+ this entry is a name used when reloading all the guild warz tables
 
  default = "table"
 
@@ -198,7 +198,7 @@ command level = who can change the value.(4 = Guild Master :: 6 = Admin :: 7 = s
 
 21. **GM_minimum**
 
- this entry is used to identify the minimum required rank for GM's to access the GM commands
+ this entry is used to identify the minimum required rank for GM's to access the GGW GM commands.
 
 
 22. **currency**
@@ -210,7 +210,7 @@ command level = who can change the value.(4 = Guild Master :: 6 = Admin :: 7 = s
 
 23. **loc_cost**
 
- this is where you set how much a location base cost is
+ this is where you set how much a location base cost is(just the basic area without anything added) 
 
 
 24. **farm_cost**
@@ -299,7 +299,7 @@ command level = who can change the value.(4 = Guild Master :: 6 = Admin :: 7 = s
 
  item id used for the flag
 
- default = 187432 :: core uses a players team value to shift this value +1 when needed
+ default = 187432 :: core uses a players team value to shift this value +1 to offset faction flags when needed
 
 
 39. **farm_id**
