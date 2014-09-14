@@ -377,4 +377,10 @@ command level = who can change the value.(4 = Guild Master :: 6 = Admin :: 7 = s
 
 52. **guild_invite**
 
- guild level setting that allows guild flags to open a gossip menu allowing non-guild members to join the flag's guild. default = 1 :: 0 == off :: 1 == on
+ guild level setting that allows guild flags to open a gossip menu allowing non-guild members to join the flag's guild.
+
+ command level `4` - Guild Master
+
+ settings 0 == off :: 1 == on
+
+ default = 1 
