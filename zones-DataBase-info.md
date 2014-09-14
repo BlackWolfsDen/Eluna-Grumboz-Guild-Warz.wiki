@@ -1,53 +1,53 @@
 #columns:
 
 1. entry
-     unique id used to identify a specific location data .
-     used by players to teleport to a specific location.
+>      unique id used to identify a specific location data .
+>      used by players to teleport to a specific location.
 
 2. map_id
-     the map id of the location.
+>      the map id of the location.
 
 3. area_id
-     the area id of the location.
+>       the area id of the location.
 
 4. zone_id
-     the zone id of the location.
+>      the zone id of the location.
 
 5. guild_name
-     the guild name of the owning guild of the location.
+>     the guild name of the owning guild of the location.
 
 6. team
-     the team id of the locations owner.
+>     the team id of the locations owner.
 
 7. x
-     the x position of the locations guild flag.
+>     the x position of the locations guild flag.
 
 8. y
-     the y position of the locations guild flag.
+>     the y position of the locations guild flag.
 
 9. z
-     the z position of the locations guild flag.
+>     the z position of the locations guild flag.
 
 10. farm_count
-     the amount of farms on the location.
+>     the amount of farms on the location.
 
 11. barrack_count
-     the amount of barracks on the location.
+>     the amount of barracks on the location.
 
 12. hall_count
-     the amount of halls on the location.
+>     the amount of halls on the location.
 
 13. pig_count
-     the amount of pigs on the location.
+>     the amount of pigs on the location.
 
 14. guard_count
-     the amount of guards on the location.
+>     the amount of guards on the location.
 
 15. flag_id
-     the guid of the guild flag.
+>     the guid of the guild flag.
 
 16. fs_time
-     game time of when the locations guild flag was spawned. used for `n-tag-flag-timer`.
+>     game time of when the locations guild flag was spawned. used for `n-tag-flag-timer`.
 
 17. guild_id
-     guid of the locations owning guild.
+>     guid of the locations owning guild.
