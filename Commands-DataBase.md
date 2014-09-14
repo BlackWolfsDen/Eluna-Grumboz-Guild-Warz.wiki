@@ -370,3 +370,11 @@ command level = who can change the value.(4 = Guild Master :: 6 = Admin :: 7 = s
  values = (1 = 1 second )
 
  default = 300 (seconds)
+
+51. **guild_id**
+
+ id of guild.
+
+52. **guild_invite**
+
+ guild level setting that allows guild flags to open a gossip menu allowing non-guild members to join the flag's guild. default = 1 :: 0 == off :: 1 == on
