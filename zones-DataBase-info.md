@@ -47,7 +47,7 @@
      the guid of the guild flag.
 
 16. fs_time
-     timer for `no-tag-flag-timer` in ms 1000 = 1 second.
+     game time of when the locations guild flag was spawned. used for `n-tag-flag-timer`.
 
 17. guild_id
      guid of the locations owning guild.
