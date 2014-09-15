@@ -1,4 +1,4 @@
-This is a Dark Mutation of your average Guild House/Plot Systems.
+![](http://i.imgur.com/skCy5bm.png)This is a Dark Mutation of your average Guild House/Plot Systems.
 
 ok this allows guildmasters to purchase multiple locations based on(map id, zone id, area id).
 
