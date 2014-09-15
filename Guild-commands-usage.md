@@ -1,13 +1,13 @@
 **Guild commands usage**
 
 ***
-info - list the basic information of a location this will show the location id - used for the gtele command.
+info - list the basic information of a location this will show the loc ID - used for the gtele command.
  who owns the location - "SERVER" is default un-owned location owner.
  how many farms, halls, and pigs.
 
  ![](http://i.imgur.com/skCy5bm.png)![](http://i.imgur.com/LA8cumT.png)
 
-list - will produce a list of ALL locations owned by a players guild. entry is the LOC id.(used for 'gtele' command)
+list - will produce a list of ALL locations owned by a players guild. entry is the Loc ID.(used for 'gtele' command)
 
  ![](http://i.imgur.com/jLH5uHZ.png)
 
