@@ -5,7 +5,7 @@ ok this allows guildmasters to purchase multiple locations based on(map id, zone
 first jump onto guild chat channel '/g', find a nice location and check if the location is available.
 now you found a location you like but dunno if its available. just use the 'info' command to post the area's info in your chat window. if faction is 'for sale' the you may buy it.
 
-![](http://i.imgur.com/skCy5bm.png)
+![](http://i.imgur.com/skCy5bm.png)![](http://i.imgur.com/LA8cumT.png)
 
 just use the command 'buy area' and a faction based flag will spawn at your location. this flag is the center-point used for the guild teleport system.
 now we must start of with some farms. use the command 'buy farm' and a small pig farm will appear at your location. now you can add pigs. use the command 'buy pig' and a faction based pig will appear. these pigs will produce gold every half hour to the guild members. the more pigs a guild has then the more gold they get per half hour. these values can be change by the admin.
