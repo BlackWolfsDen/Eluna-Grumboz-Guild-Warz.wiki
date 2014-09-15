@@ -1,9 +1,12 @@
-![](http://i.imgur.com/skCy5bm.png)This is a Dark Mutation of your average Guild House/Plot Systems.
+This is a Dark Mutation of your average Guild House/Plot Systems.
 
 ok this allows guildmasters to purchase multiple locations based on(map id, zone id, area id).
 
 first jump onto guild chat channel '/g', find a nice location and check if the location is available.
 now you found a location you like but dunno if its available. just use the 'info' command to post the area's info in your chat window. if faction is 'for sale' the you may buy it.
+
+![](http://i.imgur.com/skCy5bm.png)
+
 just use the command 'buy area' and a faction based flag will spawn at your location. this flag is the center-point used for the guild teleport system.
 now we must start of with some farms. use the command 'buy farm' and a small pig farm will appear at your location. now you can add pigs. use the command 'buy pig' and a faction based pig will appear. these pigs will produce gold every half hour to the guild members. the more pigs a guild has then the more gold they get per half hour. these values can be change by the admin.
 now you have a few farms and pigs you can now add a barracks to provide guards. use the command 'buy barrack' and a barracks will appear at your location. now you may get stuck but no problem. use the command 'info' again and you will see a location id xxx at the top. use the 'gtele xxx' and you will get teleported to the locations flag.
