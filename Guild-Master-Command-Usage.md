@@ -14,7 +14,7 @@ these commands are rank access. guildmaster rank = 0 officer = 1, veteran = 2, m
 so if a guild master wants 1 rank below him to sell then the rank setting should be 1. so officers and master can sell.
 if a master want the 2nd rank to buy then the buy rank would be set to 2 so veterans, officers and master can buy.
 
-set - used buy the guild master to change settings and values.
+set - used by the guild master to change settings and values.
  the guild master can change values for:
   to change the guild level buy access level from 0 to 1 use 'set GLD_lvlb 1'
   to change the GUILD level sell access level from 0 to 1 use 'set GLD_lvls 1'
