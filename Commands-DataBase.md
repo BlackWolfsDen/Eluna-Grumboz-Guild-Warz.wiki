@@ -265,11 +265,14 @@
 
 34. **pig_payz**
 
- this is where  you set the timer for pig_payz in milli-seconds
+*  this is where  you set the timer for pig_payz in milli-seconds
 
- default = 1800000
+*  default = 1800000
 
- values = (1 = 1ms :: 1000 = 1 second ::  60000 = 1 minute :: 600000 == 10 minutes :: 900000 == 15 minutes :: 1800000 == 30 minutes)
+*  Values:
+
+ *   1 = 1ms :: 1000 = 1 second ::  60000 = 1 minute :: 300000 = 5 minutes 
+ *   600000 == 10 minutes :: 900000 == 15 minutes :: 1800000 == 30 minutes
 
 
 35. **gift_count**
@@ -281,7 +284,7 @@
 
 36. **flag_require**
 
- this is where you can set the core to require thatan invading force **MUST** kill **ALL** guards before they can tag the flag.
+ this is where you can set the core to require that an invading force **MUST** kill **ALL** guards before they can tag the flag.
 
  values = (0 = off, 1 = on)
 
@@ -299,7 +302,7 @@
 
  item id used for the flag
 
- default = 187432 :: core uses a players team value to shift this value +1 to offset faction flags when needed
+ default = 187432 :: core uses a players team value to shift this value +1 to offset flags/go's/npc's id's when needed
 
 
 39. **farm_id**
@@ -367,7 +370,7 @@
 
  value used for the no-tag-flag-timer duration in seconds
 
- values = (1 = 1 second )
+ 1 = 1 second :: 60 = 1 minute :: 300 = 5 minutes :: 600 = 10 minutes :: 900 = 15 minutes :: 1800 = 30 minutes
 
  default = 300 (seconds) = 5 minutes
 
