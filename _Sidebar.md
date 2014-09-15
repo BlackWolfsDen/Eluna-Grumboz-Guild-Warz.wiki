@@ -4,4 +4,4 @@
 3. [help](https://github.com/BlackWolfsDen/Grumboz-Guild-Warz/wiki/Help-DataBase-settings)
 4. [zones](https://github.com/BlackWolfsDen/Grumboz-Guild-Warz/wiki/zones-DataBase-info)
 5. [Guild command usage](https://github.com/BlackWolfsDen/Grumboz-Guild-Warz/wiki/Guild-commands-usage)
-6. [Guild Master command usage](https://github.com/BlackWolfsDen/Grumboz-Guild-Warz/wiki/zones-DataBase-info)
+6. [Guild Master command usage](https://github.com/BlackWolfsDen/Grumboz-Guild-Warz/wiki/Guild-Master-Command-Usage)
