@@ -369,11 +369,11 @@
 
  values = (1 = 1 second )
 
- default = 300 (seconds)
+ default = 300 (seconds) = 5 minutes
 
 51. **guild_id**
 
- id of guild.
+ unique id of guild.
 
 52. **guild_invite**
 
@@ -383,4 +383,4 @@
 
  settings 0 == off :: 1 == on
 
- default = 1 
+ default = 1 on 
