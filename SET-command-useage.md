@@ -21,3 +21,9 @@
  * the 'help set xxx_xxx' will porduce info for the specific command/setting xxx_xxx
   * for example. the admin can turn on/off the 'Anarchy' system. just type 'help set anarchy' and a small bit of info about it will be posted in the chat screen.
   * to turn it on just type 'set anarchy 1' and now the anarchy system is active.
+
+ * ok for you more advanced users who say 'wait a minute cant i change the word for commands and others.?'
+  * YES . YES you can.currently your guild members type 'commands' to list all the commands they can use.
+  * but as a guild master you can change the word 'commands' to 'comm' or 'com' or 'fucker' or what-ever y ou want. just type 'set commands comm' and now the guildmembers must type 'comm' to list commands.
+  * ![](http://i.imgur.com/Cxje3ne.png)
+  * in the pic above now i have to type 'comm' to list all my commands.
