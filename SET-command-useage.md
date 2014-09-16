@@ -17,3 +17,7 @@
   * but the guild master doesnt want all that riff-raff joining the guild. type the command 'help set guild_invite' 
   * ![](http://i.imgur.com/ZpEri7t.png)
   * in the picture above you will see the settings current setting and an example. now you want to turn it off. just type 'set guild_invite 0' and the system for only your guild will turn off.
+
+ * the 'help set xxx_xxx' will porduce info for the specific command/setting xxx_xxx
+  * for example. the admin can turn on/off the 'Anarchy' system. just type 'help set anarchy' and a small bit of info about it will be posted in the chat screen.
+  * to turn it on just type 'set anarchy 1' and now the anarchy system is active.
