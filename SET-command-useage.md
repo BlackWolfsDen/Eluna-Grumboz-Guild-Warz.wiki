@@ -5,8 +5,7 @@
 'set`
  * this command allows the guild master and admin to turn on/off features and change settings 'LIVE IN GAME'.
  * first guildmasters can turn on or off guild features like 'guild_invite'.
- * type the command 'help set' . this will list all the features, settings and misc things you have acces to change.
-  * the 'help set' command will only post commands and setting you have access to change.
+ * type the command 'help set' . this will list all the features, settings and misc things YOU have access to change.
   * first we will change what guild rank can access the buy command. by default only the guildmaster can use the buy command. scroll thru the list produced by the 'help set' command.
   * ![](http://i.imgur.com/jBHq0mn.png)
   * ok in the picture above you will see 'GLD_lvlb`. this is the setting that allows access to the buy command for a specific guild. currently it is set to 0 by default.
