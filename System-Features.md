@@ -1,3 +1,27 @@
 **System Features**
 
 ***
+1. guild_invite
+ * guild level feature.
+ * settings 0 = off / 1 = on
+ * this allows non-guild members to interact with the guild flags. if a guild master set it to on then when a non-guild player clicks a flag it will open a gossip menuu to offer the player an option to join that guild.
+
+2. flag_require
+ * Admin level feature.
+ * settings 0 = off / 1 = on.
+ * this will require that ALL guards must be killed before an invader can take a flag.
+
+3. anarchy
+ * Admin level feature.
+ * settings 0 = off / 1 = on.
+ * this allows same faction invasions. Ally vs Ally Horde vs Horde.
+
+4. f_timer
+ * Admin level feature.
+ * settings 0 = off / 1 = on.
+ * this allows a timer to be apllied to a flag when it spawns so an area cant be taken back and forth.
+ * the s_timer is the timer setting.
+
+5. gift_count
+ * Admin level feature.
+ * this will gift x amount of the custom currency to a newly created guild's guild master to help them get started.
