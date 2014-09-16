@@ -10,7 +10,7 @@
  * go to the sql folder:
   * grind the 'Eluna Grumbo'z Guild Warz table.sql' into your sql DB. it will create a new DB with tables and default data.
   * select your world DB and grind the 'Eluna Grumbo'z Guild Warz item_npc.sql' and the 'Guild_Coin.sql' 
-  * for shitz and giggles do a FULL server restart .. this includes restarting SQL.
+  * for shitz and giggles do a FULL server restart .. this includes restarting SQL to avoid ANY errors.
   * now you should see your console belch out info when the server starts loading eluna scripts.
   * poof your ready to go.
 
