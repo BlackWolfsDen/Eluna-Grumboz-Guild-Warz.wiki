@@ -13,7 +13,7 @@
 
 2. **commands**
 
- this entry is is a command used to list all available commands to the player.
+ this entry is a command used to list all available commands to the player.
 
  default = "commands"
 
