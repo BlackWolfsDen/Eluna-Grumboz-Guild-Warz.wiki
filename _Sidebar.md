@@ -1,6 +1,6 @@
 # Databases:
 1. [INTRO.](https://github.com/BlackWolfsDen/Grumboz-Guild-Warz/wiki/Introduction-and-instructions)
-2. [Installation.](https://github.com/BlackWolfsDen/Grumboz-Guild-Warz/wiki/Introduction-and-instructions)
+2. [Installation.](https://github.com/BlackWolfsDen/Grumboz-Guild-Warz/wiki/Installation)
 3. [commands DB.](https://github.com/BlackWolfsDen/Grumboz-Guild-Warz/wiki/Commands-DataBase)
 4. [help DB.](https://github.com/BlackWolfsDen/Grumboz-Guild-Warz/wiki/Help-DataBase-settings)
 5. [zones DB.](https://github.com/BlackWolfsDen/Grumboz-Guild-Warz/wiki/zones-DataBase-info)
