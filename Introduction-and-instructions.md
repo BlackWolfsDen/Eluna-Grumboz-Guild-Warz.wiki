@@ -1,6 +1,6 @@
 This is a Dark Mutation of your average Guild House/Plot Systems.
 
-ok this allows guildmasters to purchase multiple locations based on(map id, zone id, area id).
+ok this allows guildmasters to purchase multiple locations based on(map id, zone id, area id). guilds can group up and seek out the enemies guild locations and invade them. piliage them, strip them down for profit, or keep it for your guilds own, cutting a path deep into enemy territories. or with Anarchy system active your guild can invade **ANY** guild locaction other than your own. **Pure Chaotic Anarchy**
 
 first jump onto guild chat channel '/g', find a nice location and check if the location is available.
 now you found a location you like but dunno if its available. just use the 'info' command to post the area's info in your chat window. if faction is 'for sale' the you may buy it.
