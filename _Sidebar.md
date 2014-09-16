@@ -9,4 +9,4 @@
 8. [Admin/Game Master command usage.](https://github.com/BlackWolfsDen/Grumboz-Guild-Warz/wiki/Game-Master-Command-Usage)
 9. [GuildMaster/Admin 'set' command usage.](https://github.com/BlackWolfsDen/Grumboz-Guild-Warz/wiki/SET-command-useage)
 10. [System Features.](https://github.com/BlackWolfsDen/Grumboz-Guild-Warz/wiki/System-Features)
-
+11. [Instructional Videos.](https://github.com/BlackWolfsDen/Grumboz-Guild-Warz/wiki/System-Features)
