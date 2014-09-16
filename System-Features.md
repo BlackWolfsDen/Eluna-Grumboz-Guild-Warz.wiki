@@ -16,7 +16,7 @@
 3. anarchy
  * Admin level feature.
  * settings 0 = off / 1 = on.
- * this allows same faction invasions. Ally vs Ally Horde vs Horde.
+ * this allows same faction invasions. Ally vs Ally vs Horde vs Horde.
  * default 0
 
 4. f_timer
