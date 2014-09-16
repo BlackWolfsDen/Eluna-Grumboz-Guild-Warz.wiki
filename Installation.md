@@ -15,4 +15,4 @@
   * poof your ready to go.
 
 2. For Paste Bin Users:
-  * just copy and paste .... the repo name everything the same ... follow the above directions.
+  * just copy and paste the repo ... name everything the same ... follow the above directions.
