@@ -6,4 +6,4 @@
 5. [Guild command usage.](https://github.com/BlackWolfsDen/Grumboz-Guild-Warz/wiki/Guild-commands-usage)
 6. [Guild Master command usage.](https://github.com/BlackWolfsDen/Grumboz-Guild-Warz/wiki/Guild-Master-Command-Usage)
 7. [Admin/Game Master command usage.](https://github.com/BlackWolfsDen/Grumboz-Guild-Warz/wiki/Game-Master-Command-Usage)
-8. [GuildMaster/Admin 'set' command usage.](https://github.com/BlackWolfsDen/Grumboz-Guild-Warz/wiki/)
+8. [GuildMaster/Admin 'set' command usage.](https://github.com/BlackWolfsDen/Grumboz-Guild-Warz/wiki/SET-command-useage)
