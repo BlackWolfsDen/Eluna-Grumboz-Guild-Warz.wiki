@@ -1,7 +1,7 @@
 **PERKS**
 
 ***
-Pig Payz
+Guild Pigs aKa 'Pig Payz'
  * This system allows each of the guild pigs to produce 10 gold every half hour for each guild member.
   * pig_payz is the ammount in copper to pay each guild member.
    * default 100000 in copper = 10 gold
