@@ -1,6 +1,6 @@
 **Installation**
 ***
-### First off this is for Eluna ONLY
+### First off this is for !! TrinityCore2 with Eluna Engine ONLY !!
 ### This is NOT a C++ script
 
 ***
