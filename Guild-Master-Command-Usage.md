@@ -10,6 +10,8 @@ sell - used to sell xxx. the guild master can allow lower ranked members to acce
 
 ![](http://i.imgur.com/olnrvsn.png)
 
+When the guild master sells a building or npc , they will get there money back BUT guards are disposable and the wont get any coin back. Guards Dont respawn and dont return coin when removed.
+
 these commands are rank access. guildmaster rank = 0 officer = 1, veteran = 2, member = 3, initiate = 4, if custom ranks then they would be the same values.
 so if a guild master wants 1 rank below him to sell then the rank setting should be 1. so officers and master can sell.
 if a master want the 2nd rank to buy then the buy rank would be set to 2 so veterans, officers and master can buy.
