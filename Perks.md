@@ -23,6 +23,8 @@ Guild Teleporter
 
 ***
 Set Command
-  * this allows guild masters to customize there guild's individual settings and admins to set and change higher settings ALL live in game.
+  * allows Live In Game changes.
+  * guild masters can customize there guild's individual settings.
+  * admins can change higher settings ALL live in game.
 
 ***
