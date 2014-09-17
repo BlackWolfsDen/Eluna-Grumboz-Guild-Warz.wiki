@@ -11,7 +11,8 @@ Guild Pigs aKa 'Pig Payz'
 
 ***
 Guild Guards
-  * now guild masters can purchase guards to help protect there locations. these guards will tell the guild members when and what location is under attack so they may teleport to the location.
+  * guild masters can purchase guards to help protect there locations.
+  * guards will announce to the guild what Loc id is under attack so they can gtele to the location.
   * The guards DONT respawn after death.
   * Guard's are disposable and the guild master wont get any money back if they sell them.
 
@@ -22,6 +23,6 @@ Guild Teleporter
 
 ***
 Set Command
-  * this allows guild masters to customize there guild's individual settings and admins to set and change higher settings live in game.
+  * this allows guild masters to customize there guild's individual settings and admins to set and change higher settings ALL live in game.
 
 ***
