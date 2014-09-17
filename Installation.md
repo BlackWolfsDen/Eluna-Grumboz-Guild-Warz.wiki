@@ -19,7 +19,7 @@ For GitHub users:
 ***
 
 For PasteBin users:
- * Download the .ZIP file and unpack the folder into your lua_scripts folder.
+ * Download the [.ZIP FILE](https://github.com/BlackWolfsDen/Grumboz-Guild-Warz/archive/master.zip) and unpack the folder into your lua_scripts folder.
  * go to the sql folder.
  * grind the 'Eluna Grumbo'z Guild Warz table.sql' into your sql DB. it will create a new stand-alone DB with tables and default data.
  * select your world DB and grind the 'Eluna Grumbo'z Guild Warz item_npc.sql' and the 'Guild_Coin.sql' 
