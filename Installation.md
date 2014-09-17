@@ -1,8 +1,7 @@
 **Installation**
-
 ***
-**First off this is for Eluna ONLY**
-**This is not a C++ script**
+### First off this is for Eluna ONLY
+### This is NOT a C++ script
 
 ***
 
