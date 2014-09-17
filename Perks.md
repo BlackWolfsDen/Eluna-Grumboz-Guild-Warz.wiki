@@ -21,6 +21,8 @@ Set Command
 ***
 Guild Guards
   * now guild masters can purchase guards to help protect there locations. these guards will tell the guild members when and what location is under attack so they may teleport to the location.
+  * The guards DONT respawn after death.
+  * Guards are disposable and the guild master wont get any money back if they sell them.
 
 ***
 Guild Halls
