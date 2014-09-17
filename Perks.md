@@ -10,6 +10,12 @@ Guild Pigs aKa 'Pig Payz'
 
 
 ***
+Guild Guards
+  * now guild masters can purchase guards to help protect there locations. these guards will tell the guild members when and what location is under attack so they may teleport to the location.
+  * The guards DONT respawn after death.
+  * Guards are disposable and the guild master wont get any money back if they sell them.
+
+***
 Guild Teleporter
   * this command allows guild members to teleport to any of there guild locations.
    * default command 'gtele xxxx' where xxxx = Loc ID.
@@ -17,15 +23,5 @@ Guild Teleporter
 ***
 Set Command
   * this allows guild mastersto customize there guilds individual settings and admins to set and change higher settings live in game.
-
-***
-Guild Guards
-  * now guild masters can purchase guards to help protect there locations. these guards will tell the guild members when and what location is under attack so they may teleport to the location.
-  * The guards DONT respawn after death.
-  * Guards are disposable and the guild master wont get any money back if they sell them.
-
-***
-Guild Halls
-  * now a guild master may erect a guild hall in every location.
 
 ***
