@@ -1,6 +1,6 @@
 **This is a Dark Mutation of your average Guild House/Plot Systems.**
 
-**This will probably be the most advanced Guild House/Plot System for 3.3.5a you will ever have at your finger-tips.**
+**This will probably be the most advanced Guild House/Plot System you will ever have at your finger-tips.**
 
 This allows guildmasters to purchase multiple locations based on(map id, zone id, area id). guilds can group up and seek out other guild locations and invade them. piliage them, strip them down and sell them off for profit, or keep it for your guild wealth, cutting a path deep into enemy territories. or with Anarchy system active your guild can invade **ANY** guild locaction other than your own. **Pure Chaotic Anarchy** Yea you can even invade the SAME FACTION.
 
