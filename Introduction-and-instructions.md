@@ -2,7 +2,7 @@
 
 **This will probably be the most advanced Guild House/Plot System you will ever have at your finger-tips.**
 
-This allows guildmasters to purchase multiple locations based on(map id, zone id, area id). guilds can group up and seek out other guild locations and invade them. piliage them, strip them down and sell them off for profit, or keep it for your guild wealth, cutting a path deep into enemy territories. or with Anarchy system active your guild can invade **ANY** guild locaction other than your own. **Pure Chaotic Anarchy** Yea you can even invade the SAME FACTION.
+This allows guildmasters to purchase **multiple** **locations** based on(map id, zone id, area id). Guilds can group up and seek out other Guild locations and invade them. piliage them, strip them down and sell them off for profit, or keep it for your Guild's wealth and power, cutting a path deep into enemy territories. or with Anarchy system active your Guild can invade **ANY** Guild locaction other than your own. **Pure Chaotic Anarchy** Yea you can even invade the SAME FACTION.
 
 All Commands operate in **Guild Chat Channel ONLY**. so jump onto guild chat channel '/g', find a nice location you like and check if the location is available. just use the 'info' command to post the area's info in your chat window. if faction is 'for sale' the you may buy it.
 
