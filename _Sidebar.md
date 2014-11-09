@@ -1,7 +1,8 @@
 # Databases:
 1. [INTRO.](https://github.com/BlackWolfsDen/Grumboz-Guild-Warz/wiki/Introduction-and-instructions)
-2. [Installation.](https://github.com/BlackWolfsDen/Grumboz-Guild-Warz/wiki/Installation)
-3. **Database:**
+2. [Single-Realm Installation.](https://github.com/BlackWolfsDen/Grumboz-Guild-Warz/wiki/Installation)
+3. [Multi-Realm Installation.](https://github.com/BlackWolfsDen/TC2-Grumboz-Guild-Warz/wiki/Multi-Realm-installation)
+4. **Database:**
    * [**DB**: commands.](https://github.com/BlackWolfsDen/Grumboz-Guild-Warz/wiki/Commands-DataBase)
    * [**DB**: help.](https://github.com/BlackWolfsDen/Grumboz-Guild-Warz/wiki/Help-DataBase-settings)
    * [**DB**: zones.](https://github.com/BlackWolfsDen/Grumboz-Guild-Warz/wiki/zones-DataBase-info)
