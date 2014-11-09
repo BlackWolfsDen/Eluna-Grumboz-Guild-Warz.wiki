@@ -6,7 +6,10 @@
 ***
 
 For GitHub users:
- *  Clone the repo ---> https://github.com/BlackWolfsDen/TC2-Grumboz-Guild-Warz.git  
+ *  Clone the repo
+  * [TC2 Wotlk](https://github.com/BlackWolfsDen/TC2-Grumboz-Guild-Warz/tree/master)
+  * [TC2 Cata](https://github.com/BlackWolfsDen/TC2-Grumboz-Guild-Warz/tree/Cataclysm-4.3.4)
+
  *  copy the folder to your lua_scripts folder.
  *  go to the sql folder.
  * grind the 'Eluna Grumbo'z Guild Warz table.sql' into your sql DB. it will create a new stand-alone DB with tables and default data.
