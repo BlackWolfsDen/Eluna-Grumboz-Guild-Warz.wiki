@@ -1,6 +1,6 @@
 **Installation**
 ***
-### First off this is for TrinityCore2 3.3.5a with Eluna Engine ONLY
+### First off this is for TrinityCore2 with Eluna Engine Wotlk/Cata ONLY
 ### This is NOT a C++ script
 
 ***
