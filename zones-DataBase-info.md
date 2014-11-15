@@ -47,7 +47,7 @@
 >     the guid of the guild flag.
 
 16. fs_time
->     game time of when the locations guild flag was spawned. used for `n-tag-flag-timer`.
+>     game time of when the locations guild flag was spawned. used for `no-tag-flag-timer`.
 
 17. guild_id
 >     guid of the locations owning guild.
