@@ -2,7 +2,7 @@
 
 1. entry:
 
- unique entry id that corosponds with commands entry id.
+ unique entry id that corresponds with commands entry id.
 
 2. name
 
