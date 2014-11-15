@@ -22,11 +22,16 @@
 4. f_timer
  * Admin level feature.
  * settings 0 = off / 1 = on.
- * this allows a timer to be apllied to a flag when it spawns so an area cant be taken back and forth.
+ * this allows a `no-tag-flag` timer to be applied to a flag when it spawns so an area cant be taken back and forth.
  * the s_timer is the timer setting.
  * default 0
+ 
+5. s_timer
+ * duration timer for `no-tag-flag` timer
+ * value in ms. 1000 = 1 second // 60000 = 1 minute
+ *  default 300000 = 5 minutes.
 
-5. gift_count
+6. gift_count
  * Admin level feature.
  * this will gift x amount of the custom currency to a newly created guild's guild master to help them get started.
  * default 25
