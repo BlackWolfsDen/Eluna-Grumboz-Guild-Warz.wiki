@@ -33,6 +33,6 @@ For PasteBin users:
 
    ![](http://i.imgur.com/7RwXnru.png)
 
- * poof your ready to go.
+* poof your ready to go.
 
 ***
