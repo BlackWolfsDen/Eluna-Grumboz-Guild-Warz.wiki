@@ -16,7 +16,7 @@ For GitHub users:
  * select your world DB and grind the 'Eluna Grumbo'z Guild Warz Npc_Gob_Item.sql' into your world DB.
  * for shitz and giggles do a FULL server restart .. this includes restarting SQL to avoid ANY errors.
  * now you should see your console belch out info when the server starts loading eluna scripts.
- * poof your ready to go.
+* poof your ready to go.
 
 ***
 
