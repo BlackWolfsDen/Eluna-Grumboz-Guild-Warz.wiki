@@ -31,7 +31,7 @@ For PasteBin users:
  * for shitz and giggles do a FULL server restart .. this includes restarting your SQL server to avoid ANY errors.
  * now you should see your console belch out info when the server starts loading Eluna scripts.
 
-![](http://i.imgur.com/7RwXnru.png)
+   ![](http://i.imgur.com/7RwXnru.png)
 
  * poof your ready to go.
 
