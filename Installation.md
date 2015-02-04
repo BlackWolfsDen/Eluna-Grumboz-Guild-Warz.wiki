@@ -6,7 +6,7 @@
 ***
 
 For GitHub users:
- *  Clone the repo
+ *  Clone the repo version you need:
   * [TC2 Wotlk](https://github.com/BlackWolfsDen/TC2-Grumboz-Guild-Warz/tree/TC2-335a)
   * [TC2 Cata](https://github.com/BlackWolfsDen/TC2-Grumboz-Guild-Warz/tree/TC2-4.3.4)
 
