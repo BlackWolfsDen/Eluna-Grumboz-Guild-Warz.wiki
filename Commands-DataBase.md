@@ -331,6 +331,7 @@
 
 
 44. **buffer_id**
+
  creature id used for the buff vendors.
 
 
