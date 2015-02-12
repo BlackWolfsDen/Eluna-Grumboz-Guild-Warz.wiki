@@ -330,7 +330,8 @@
  creature id used for the guards
 
 
-44. **x1** -- unused
+44. **buffer_id**
+ creature id used for the buff vendors.
 
 
 45. **x2** -- unused
