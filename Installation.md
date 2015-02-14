@@ -13,7 +13,7 @@ For GitHub users:
  *  copy the folder to your lua_scripts folder.
  *  go to the sql folder.
  * grind the 'Eluna Grumbo'z Guild Warz table.sql' into your sql DB. it will create a new stand-alone DB with tables and default data.
- * select your world DB and grind the 'Eluna Grumbo'z Guild Warz Npc_Gob_Item.sql' into your world DB.
+ * select your world DB and grind the proper 'NPC_GOB_item.sql' into your world DB.
  * for shitz and giggles do a FULL server restart .. this includes restarting SQL to avoid ANY errors.
  * now you should see your console belch out info when the server starts loading eluna scripts.
  * ![](http://i.imgur.com/7RwXnru.png)
