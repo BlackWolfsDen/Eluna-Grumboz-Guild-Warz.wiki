@@ -19,8 +19,6 @@
 
  example"/guild commands" will produce a list of commands and settings available to the player.
 
- command level `4` - Guild Master
-
 
 3. **info_loc**
 
@@ -270,13 +268,19 @@
 
  this is where you set the cost of each vendor1.
 
+ command level `6` - Admin
+
 31. **vendor2_cost**
 
  this is where you set the cost of each vendor2.
 
+ command level `6` - Admin
+
 32. **vendor3_cost**
 
  this is where you set the cost of each vendor3.
+
+ command level `6` - Admin
 
 33. **farm_L**
 
@@ -307,13 +311,19 @@
 
  his is where you set the limit of vendor1 per location.
 
+ command level `6` - Admin
+
 39. **vendor2_L**
 
  this is where you set the limit of vendor2 per location.
 
+ command level `6` - Admin
+
 40. **vendor3_L**
 
  this is where you set the limit of vendor3 per location.
+
+ command level `6` - Admin
 
 
 41. **pig_payz**
@@ -397,17 +407,20 @@
 52. **vendor1_id**
 
  creature id used for the vendor1.
-
+ 
+command level `6` - Admin
 
 53. **vendor2_id**
 
  creature id used for the vendor2.
 
+ command level `6` - Admin
 
 54. **vendor3_id**
 
  creature id used for the vendor3.
 
+ command level `6` - Admin
 
 55. **command_set**
 
@@ -461,3 +474,8 @@
 
 61. **color_1 to color_15**
    HEX color codes used to add color to all the menus.
+
+   command level `4` - Guild Master
+ 
+  command level `6` - Admin
+
