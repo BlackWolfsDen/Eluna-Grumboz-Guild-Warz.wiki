@@ -43,11 +43,20 @@
 14. guard_count
 >     the amount of guards on the location.
 
-15. flag_id
+15. vendor1_count
+>     the amount of vendor1 per location.
+
+16. vendor2_count
+>     the amount of vendor2 per location.
+
+17. vendor3_count
+>     the amount of vendor3 per location.
+
+18. flag_id
 >     the guid of the guild flag.
 
-16. fs_time
+19. fs_time
 >     game time of when the locations guild flag was spawned. used for `no-tag-flag-timer`.
 
-17. guild_id
+20. guild_id
 >     guid of the locations owning guild.
