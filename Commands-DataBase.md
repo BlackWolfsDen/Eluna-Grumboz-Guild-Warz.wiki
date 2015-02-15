@@ -328,25 +328,25 @@
 
 41. **pig_payz**
 
-*  this is where  you turn on the pig_payz.
+ *  this is where  you turn on the pig_payz.
 
-*  default = 1
+ *  default = 1
 
-*  Values:
+ *  Values:
 
  *   1 = on / 0 = off
 
 
 42. **pig_payz_timer**
 
-*  this is where  you set the timer for pig_payz in milli-seconds
+ *  this is where  you set the timer for pig_payz in milli-seconds
 
-*  default = 1800000
+ *  default = 1800000
 
-*  Values:
+ *  Values:
 
- *   1 = 1ms :: 1000 = 1 second ::  60000 = 1 minute :: 300000 = 5 minutes 
- *   600000 == 10 minutes :: 900000 == 15 minutes :: 1800000 == 30 minutes
+  *   1 = 1ms :: 1000 = 1 second ::  60000 = 1 minute :: 300000 = 5 minutes 
+  *   600000 == 10 minutes :: 900000 == 15 minutes :: 1800000 == 30 minutes
 
 
 43. **gift_count**
@@ -408,13 +408,15 @@
 
  creature id used for the vendor1.
  
-command level `6` - Admin
+ command level `6` - Admin
+
 
 53. **vendor2_id**
 
  creature id used for the vendor2.
 
  command level `6` - Admin
+
 
 54. **vendor3_id**
 
