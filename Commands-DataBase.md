@@ -125,7 +125,7 @@
 
 13. **vendor1**
 
- this entry is a name used for the vendor1, vendor2, vendor3.
+ this entry is a name used for the vendor1.
 
  default = "vendor1"
 
