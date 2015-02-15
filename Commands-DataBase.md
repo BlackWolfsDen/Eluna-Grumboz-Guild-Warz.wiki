@@ -153,25 +153,7 @@
 
  example "/guild buy vendor3" will allow a member to buy a vendor if they can access the buy command
 
-16. **buy**
-
- this is the built-in command used to buy gob's, npc's.
- 
- command level `4` - Guild Master
-
- example "/guild buy area" allows a member with access to buy connad to purchase a location
-
-
-17. **sell**
-
- this entry is the command used to sell xx.
-
- command level `4` - Guild Master
-
- example "/guild sell area" allows a member with access to sell command to sell a location
-
-
-18. **GLD_lvlb**
+16. **GLD_lvlb**
 
  this value is the required level for guild buy command.
  
@@ -182,7 +164,7 @@
  command level `4` - Guild Master
 
 
-19. **GLD_lvls**
+17. **GLD_lvls**
 
  this value is the required level for guild sell command.
  
@@ -193,7 +175,25 @@
  command level `4` - Guild Master
 
 
-20. **respawn_flag**
+ **buy**
+
+ this is the built-in command used to buy gob's, npc's.
+ 
+ command level `4` - Guild Master
+
+ example "/guild buy area" allows a member with access to buy connad to purchase a location
+
+
+ **sell**
+
+ this is the command used to sell xx.
+
+ command level `4` - Guild Master
+
+ example "/guild sell area" allows a member with access to sell command to sell a location
+
+
+18. **respawn_flag**
  
  this entry is a command used to respawn a missing flag . only accessible by Game Masters who can acees GM_minimum.
 
@@ -202,7 +202,7 @@
  example"/guild flag" will spawn a new location guild flag when the original is missing.
  
 
-21. **details_loc**
+19. **details_loc**
 
  a GM command to list detailed info about a location like "info". requires GM_minimum
 
@@ -211,7 +211,7 @@
  example "/guild loc"
 
 
-22. **table**
+20. **table**
 
  this entry is a name used when reloading all the guild warz tables
 
@@ -220,101 +220,112 @@
  example "/guild reload table" will reload all the tables if Gm has GM_minimum
 
 
-23. **GM_admin**
+21. **GM_admin**
 
  this entry is where you identify the GM rank of the admin.
 
 
-24. **GM_minimum**
+22. **GM_minimum**
 
  this entry is used to identify the minimum required rank for GM's to access the GGW GM commands.
 
 
-25. **currency**
+23. **currency**
 
  this is the id of the item used for currency
  
  default = 62006 - "guild coin"
 
 
-26. **loc_cost**
+24. **loc_cost**
 
  this is where you set how much a location base cost is(just the basic area without anything added) 
 
 
-27. **farm_cost**
+25. **farm_cost**
 
  this is where you set the cost to purchase a farm
 
 
-28. **barrack_cost**
+26. **barrack_cost**
 
  this is where you set the cost to purchase a barrack
 
 
-29. **hall_cost**
+27. **hall_cost**
 
  this is where you set the cost to purchase a hall
 
 
-30. **pig_cost**
+28. **pig_cost**
 
  this is where you set the cost of each pig
 
 
-31. **guard_cost**
+29. **guard_cost**
 
  this is where you set the cost of each guard
 
-32. **vendor1_cost**
+30. **vendor1_cost**
 
  this is where you set the cost of each vendor1.
 
-33. **vendor2_cost**
+31. **vendor2_cost**
 
  this is where you set the cost of each vendor2.
 
-34. **vendor3_cost**
+32. **vendor3_cost**
 
  this is where you set the cost of each vendor3.
 
-35. **farm_L**
+33. **farm_L**
 
  this is where you set the limit of farms per location
 
 
-36. **barrack_L**
+34. **barrack_L**
 
  this is where you set the limit of barracks per location
 
 
-37. **hall_L**
+35. **hall_L**
 
  this is where you set the limit of halls per location
 
 
-38. **pig_L**
+36. **pig_L**
 
  this is where you set the limit of pigs per farm
 
 
-39. **guard_L**
+37. **guard_L**
 
  this is where you set the limit of guards per barrack
 
 
-40. **vendor1_L**
-
+38. **vendor1_L**
+ **Vendors require a hall.**
  this is where you set the limit of vendor1 per location.
 
-41. **vendor2_L**
+39. **vendor2_L**
  this is where you set the limit of vendor2 per location.
 
-42. **vendor3_L**
+40. **vendor3_L**
  this is where you set the limit of vendor3 per location.
 
 
-43. **pig_payz**
+41. **pig_payz**
+
+*  this is where  you turn on the pig_payz.
+
+*  default = 1
+
+*  Values:
+
+ *   1 = on / 0 = off
+
+
+42. **pig_payz_timer**
 
 *  this is where  you set the timer for pig_payz in milli-seconds
 
@@ -326,14 +337,14 @@
  *   600000 == 10 minutes :: 900000 == 15 minutes :: 1800000 == 30 minutes
 
 
-44. **gift_count**
+43. **gift_count**
 
  this is where you set the amount of custom currency that a guild master recieves when they create a new guild.
 
  default = 25
 
 
-45. **flag_require**
+44. **flag_require**
 
  this is where you can set the core to require that an invading force **MUST** kill **ALL** guards before they can tag the flag.
 
@@ -344,65 +355,59 @@
  example "/guild set flag_require 1" will set the core to require all guards be killed
 
 
-46. **server**
+45. **server**
 
  value used by core - DONT EDIT -
 
 
-47. **flag_id**
+46. **flag_id**
 
  item id used for the flag
 
  default = 187432 :: core uses a players team value to shift this value +1 to offset flags/go's/npc's id's when needed
 
 
-48. **farm_id**
+47. **farm_id**
 
  object id used for the farms
 
 
-49. **barrack_id**
+48. **barrack_id**
 
  object id used for the barracks
 
 
-50. **hall_id**
+49. **hall_id**
 
  object id used for the halls
 
 
-51. **pig_id**
+50. **pig_id**
 
  creature id used for the pigs
 
 
-52. **guard_id**
+51. **guard_id**
 
  creature id used for the guards
 
 
-53. **vendor1_id**
+52. **vendor1_id**
 
  creature id used for the vendor1.
 
 
-54. **vendor2_id**
+53. **vendor2_id**
 
  creature id used for the vendor2.
 
 
-55. **vendor3_id**
+54. **vendor3_id**
 
  creature id used for the vendor3.
 
 
-56. **x2** -- unused
-
-
-57. **x3** -- unused
-
-
-58. **command_set**
+55. **command_set**
 
  this entry is used for changing values in-game
 
@@ -411,7 +416,7 @@
  example "/guild set flag_require 1" will set the core to require all guards be killed
 
 
-59. **anarchy**
+56. **anarchy**
 
  this value turns on/off the Anarchy system. same faction invasions on/off
 
@@ -420,7 +425,7 @@
  default = 0
 
 
-60. **f_timer**
+57. **f_timer**
 
  this value turns on/off the no-tag-flag-timer. when a new flag is spawned then a timer will not allow it to be tagged until the timer expires.
 
@@ -429,7 +434,7 @@
  default = 0
 
 
-61. **s_timer**
+58. **s_timer**
 
  value used for the no-tag-flag-timer duration in seconds
 
@@ -437,11 +442,11 @@
 
  default = 300 (seconds) = 5 minutes
 
-62. **guild_id**
+59. **guild_id**
 
  unique id of guild.
 
-63. **guild_invite**
+60. **guild_invite**
 
  guild level setting that allows guild flags to open a gossip menu allowing non-guild members to join the flag's guild.
 
@@ -450,3 +455,7 @@
  settings 0 == off :: 1 == on
 
  default = 1 on 
+
+
+61. **color_1 to color_15**
+   HEX color codes used to add color to all the menus.
