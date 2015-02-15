@@ -304,13 +304,18 @@
 
 
 38. **vendor1_L**
+
  **Vendors require a hall.**
  this is where you set the limit of vendor1 per location.
 
 39. **vendor2_L**
+
+ **Vendors require a hall.**
  this is where you set the limit of vendor2 per location.
 
 40. **vendor3_L**
+
+ **Vendors require a hall.**
  this is where you set the limit of vendor3 per location.
 
 
