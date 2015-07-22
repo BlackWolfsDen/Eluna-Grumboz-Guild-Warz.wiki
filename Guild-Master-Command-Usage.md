@@ -2,11 +2,11 @@
 
 ***
 
-buy - used to purchase xxxx. the guild master can allow lower ranked members to access the buy command.
+buy - used to purchase location's/npc's/go's. the guild master can allow lower ranked members to access the buy command.
 
 ![](http://i.imgur.com/iZ9togj.png)
 
-sell - used to sell xxx. the guild master can allow lower ranked members to access this command.
+sell - used to sell location's/npc's/go's. the guild master can allow lower ranked members to access this command.
 
 ![](http://i.imgur.com/olnrvsn.png)
 
