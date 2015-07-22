@@ -17,10 +17,10 @@ so if a guild master wants 1 rank below him to sell then the rank setting should
 if a master want the 2nd rank to buy then the buy rank would be set to 2 so veterans, officers and master can buy.
 
 set - used by the guild master to change settings and values.
- the guild master can change values for:
-  to change the guild level buy access level from 0 to 1 use 'set GLD_lvlb 1'
-  to change the GUILD level sell access level from 0 to 1 use 'set GLD_lvls 1'
-  to change the guild invite system from on to off use 'set guild_invite 0'
+* the guild master can change values for:
+  *   to change the guild level buy access level from 0 to 1 use 'set GLD_lvlb 1'
+  *   to change the GUILD level sell access level from 0 to 1 use 'set GLD_lvls 1'
+  *   to change the guild invite system from on to off use 'set guild_invite 0'
 
  ![](http://i.imgur.com/rGDY7OA.png)
 
