@@ -26,7 +26,7 @@ Admin/GameMaster must be in a guild to access anything.
 
 5. reset
 
- * this command allows GM's to reset a location back to server and reset counts.
+ * this command allows GM's to reset a locations npc/go counts, location team.
 
  * ![](http://i.imgur.com/Yp4pdyS.png)
 
