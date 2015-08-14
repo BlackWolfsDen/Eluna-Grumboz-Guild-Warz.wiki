@@ -1,4 +1,4 @@
-## Welcome to the Grumboz-Guild-Warz wiki!
+## Welcome to the Grumboz Guild Warz wiki!
 
 An absolutly new perspective of Guild Plot/House Systems.
 My alternative aproach to a Guild Plot System with blood...and death.
