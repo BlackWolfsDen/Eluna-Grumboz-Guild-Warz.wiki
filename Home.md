@@ -3,7 +3,7 @@
 An absolutly new perspective of Guild Plot/House Systems.
 My alternative aproach to a Guild Plot System with blood...and death.
 
-This will allow guild masters to purchase a vast amount of areas ,, build them up with
+This will allow guild's to purchase a vast amount of areas, or `Guild Plot's` .. build them up with
 farms to provide pigs ,, barracks to produce guards and a great hall to chill in.
 keep in mind now.. ownership is dynamic.. in other words .. you can invade and TAKE areas from **other** guilds just as they can invade yours.
 
