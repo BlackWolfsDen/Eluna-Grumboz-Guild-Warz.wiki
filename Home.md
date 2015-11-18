@@ -1,6 +1,6 @@
 ## Welcome to the Grumboz Guild Warz wiki!
 
-An absolutly new perspective of Guild Plot/House Systems.
+An absolutely new perspective of Guild Plot/House Systems.
 My alternative aproach to a Guild Plot System with blood...and death.
 
 This will allow Guild's to purchase a vast amount of areas, or `Guild Plot's` .. build them up with
