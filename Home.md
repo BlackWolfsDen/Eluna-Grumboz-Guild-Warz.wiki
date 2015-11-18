@@ -9,6 +9,6 @@ keep in mind now.. ownership is dynamic.. in other words .. you can invade and T
 
 So stay Frosty and protect your lands.
 
-`All Hail the Power of the Guild`
+`!All Hail the Power of the Guild!`
 
 For 3.3.5a WotLK , 4.3.4 Cata , (coming soon .. MoP ... WoD..?)
