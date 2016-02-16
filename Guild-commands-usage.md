@@ -13,7 +13,7 @@
 
  ![](http://i.imgur.com/jLH5uHZ.png)
 
-* '/g gtele xx' - used to teleport to each guild location. "/g gtele 2" will teleport a player to location 2 if LOC id 2 is owned by the players guild.
+* '/g gtele xx' - used to teleport to each guild location. '/g gtele 2' will teleport a player to location 2 if LOC id 2 is owned by the players guild.
 
 * '/g ver' - just posts the core versions.
 
