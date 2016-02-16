@@ -1,5 +1,7 @@
 **Guild commands usage**
+
   All commands work only in Guild Chat `/g`.
+
 ***
 * info - list the basic information of a location this will show the loc ID - used for the gtele command.
  who owns the location - "SERVER" is default un-owned location owner.
