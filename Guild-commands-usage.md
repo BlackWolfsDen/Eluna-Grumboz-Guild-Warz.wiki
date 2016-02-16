@@ -1,5 +1,5 @@
 **Guild commands usage**
-
+  All commands work only in Guild Chat `/g`.
 ***
 * info - list the basic information of a location this will show the loc ID - used for the gtele command.
  who owns the location - "SERVER" is default un-owned location owner.
@@ -13,6 +13,6 @@
 
 * gtele - used to teleport to each guild location. "gtele 2" will teleport a player to location 2 if LOC id 2 is owned by the players guild.
 
-ver - just posts the core versions.
+* ver - just posts the core versions.
 
  ![](http://i.imgur.com/QRLnwvT.png)
