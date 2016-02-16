@@ -22,7 +22,7 @@
 4. f_timer
  * Admin level feature.
  * settings 0 = off / 1 = on.
- * this allows a `no-tag-flag` timer to be applied to a flag when it spawns so an area cant be taken back and forth.
+ * this allows a `no-tag-flag` timer to be applied to a flag when it spawns so an area cant be taken until the timer expires.
  * the s_timer is the timer setting.
  * default 0
  
