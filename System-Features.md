@@ -35,3 +35,10 @@
  * Admin level feature.
  * this will gift x amount of the custom currency to a newly created guild's guild master to help them get started.
  * default 25
+
+7. Guild Ranking
+ * Now Guilds are ranked based on there total value of all there locations.
+ * Use '/g rank' to view the list of tope guilds.
+ * All guilds will receive a rank but the admin can change how many to show in the list.
+ * when non-guild players interact with guild flags they will see how the Guild ranks.
+ * When a guild members uses '/g info' on a location they will view how the Guild ranks.
