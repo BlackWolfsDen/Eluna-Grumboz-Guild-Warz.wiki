@@ -42,3 +42,4 @@
  * All guilds will receive a rank but the admin can change how many to show in the list.
  * when non-guild players interact with guild flags they will see how the Guild ranks.
  * When a guild members uses '/g info' on a location they will view how the Guild ranks.
+ * ![Guild ScoreBoard](http://i.imgur.com/aW3uO6C.jpg)
