@@ -3,7 +3,7 @@
 ***
 Guild Pigs aKa 'Pig Payz'
  * This system allows each of the guild pigs to produce 10 gold every half hour for each guild member.
-  * pig_payz is the ammount in copper to pay each guild member.
+  * pig_payz is the amount in copper to pay each guild member.
    * default 100000 in copper = 10 gold
   * pig_payz_timer is the duration value of the timer.
    * default 1800000 ms = 30 minutes.
