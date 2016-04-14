@@ -13,3 +13,4 @@
 8. [Admin/Game Master command usage.](https://github.com/BlackWolfsDen/Grumboz-Guild-Warz/wiki/Game-Master-Command-Usage)
 9. [Guild Master/Admin 'set' command usage.](https://github.com/BlackWolfsDen/Grumboz-Guild-Warz/wiki/SET-command-useage)
 10. [Instructional Videos.](https://github.com/BlackWolfsDen/Grumboz-Guild-Warz/wiki/YouTube-Demonstrations-and-Instructional-Videos.)
+11. [The Cinimatic](https://github.com/BlackWolfsDen/Eluna-Grumboz-Guild-Warz/wiki/The-Cinimatic)
