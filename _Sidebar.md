@@ -1,6 +1,6 @@
 # Databases:
 1. [INTRO.](https://github.com/BlackWolfsDen/Grumboz-Guild-Warz/wiki/Introduction-and-instructions)
-2. [The Cinimatic Story line](https://github.com/BlackWolfsDen/Eluna-Grumboz-Guild-Warz/wiki/The-Cinimatic)
+2. [The Cinimatic Story line](https://github.com/BlackWolfsDen/Eluna-Grumboz-Guild-Warz/wiki/The-Cinematic)
 3. [Single-Realm Installation.](https://github.com/BlackWolfsDen/Grumboz-Guild-Warz/wiki/Installation)
 4. [Multi-Realm Installation.](https://github.com/BlackWolfsDen/TC2-Grumboz-Guild-Warz/wiki/Multi-Realm-installation)
 5. **Database:**
