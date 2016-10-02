@@ -12,3 +12,7 @@ So stay Frosty and protect your lands.
 `!All Hail the Power of the Guild!`
 
 For 3.3.5a WotLK , 4.3.4 Cata , (coming soon .. MoP ... WoD..?)
+
+[Ale] http://emudevs.com/showthread.php/4100-ALE-Grumbo-z-Guild-Warz `Tides of War`
+[Eluna] http://emudevs.com/showthread.php/2260-Eluna-Grumbo-z-Guild-Warz `Tides of Desolation`
+[CPP] http://emudevs.com/showthread.php/5436-FOR-SALE-CPP-Grumbo-z-Guild-Warz?p=36735#post36735 `Rise of the Guild`
