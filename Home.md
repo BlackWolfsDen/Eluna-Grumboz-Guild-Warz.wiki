@@ -17,4 +17,4 @@ For 3.3.5a WotLK , 4.3.4 Cata , (coming soon .. MoP ... WoD..?)
 
 [Eluna] `Tides of Desolation` `ver 4.90e` http://emudevs.com/showthread.php/2260-Eluna-Grumbo-z-Guild-Warz
 
-[CPP] `Rise of the Guild` `ver 5.00c` http://emudevs.com/showthread.php/5436-FOR-SALE-CPP-Grumbo-z-Guild-Warz?p=36735#post36735
+[CPP] `Rise of the Guild` `ver 5.00c` http://emudevs.com/showthread.php/5436-FOR-SALE-CPP-Grumbo-z-Guild-Warz
