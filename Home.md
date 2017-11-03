@@ -13,8 +13,8 @@ So stay Frosty and protect your lands.
 
 For 3.3.5a WotLK , 4.3.4 Cata , (coming soon .. MoP ... WoD..?)
 
-[Ale] `Tides of War` `ver 3.80a` http://emudevs.com/showthread.php/4100-ALE-Grumbo-z-Guild-Warz
+[Ale] `Tides of Destruction` `ver 3.80a` http://www.ac-web.org/forums/showthread.php?177588-Lua-Guild-Warz
 
-[Eluna] `Tides of Desolation` `ver 4.90e` http://emudevs.com/showthread.php/2260-Eluna-Grumbo-z-Guild-Warz
+[Eluna] `Tides of Desolation` `ver 4.90e` https://www.getmangos.eu/forums/topic/10086-eluna-grumboz-guild-warz-tides-of-desolation/
 
-[CPP] `Rise of the Guild` `ver 5.00c` http://emudevs.com/showthread.php/5436-FOR-SALE-CPP-Grumbo-z-Guild-Warz
+[CPP] `Rise of the Guild` `ver 5.00c` https://community.trinitycore.org/topic/13347-cpp-grumboz-guild-warz-rise-of-the-guild/
